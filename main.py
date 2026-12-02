@@ -1,10 +1,13 @@
 accounts = {}
-
 def create_account():
-    name = input("Enter account name: ")
+    name = input("Enter account name: ").strip()
+
+    if not name:
+        print("Name cannot be empty.")
+        return
+
     accounts[name] = 0
     print("Account created successfully!")
-
 while True:
     print("\nWelcome to Hesam Bank")
     print("1. Create Account")
