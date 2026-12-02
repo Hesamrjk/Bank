@@ -1,10 +1,15 @@
 accounts = {}
+
 def create_account():
     name = input("Enter account name: ").strip()
 
     if not name:
         print("Name cannot be empty.")
         return
+
+if name in accounts:
+    print("Account already exists.")
+    return
 
     accounts[name] = 0
     print("Account created successfully!")
